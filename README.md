@@ -10,20 +10,15 @@ It combines workout analytics, personal performance tracking and boxing educatio
 
 https://lakehalh-stack.github.io/roundtrack/
 
-**Current release:** V10 — MVP
+**Current release:** V12 — MVP
 
 ## Key features
 
-- Secure user registration and authentication.
-- Account-specific workout data and cloud persistence.
-- Apple Health workout data import.
-- Training volume, consistency, heart rate and energy expenditure analytics.
-- Comparative performance insights.
-- Boxing Academy with searchable educational guides.
-- English, French and Arabic interface support, with partial localization.
-- Light, dark and system appearance modes.
-- Responsive desktop and mobile interface.
-- Subscription management concept.
+- Direct workout data entry.
+- Excel (.xlsx), CSV (.csv) and Apple Health XML data import.
+- Import validation and duplicate prevention.
+- Downloadable workout data template.
+- Personal cloud storage and cross-device accessibility.
 
 ## Technology stack
 
